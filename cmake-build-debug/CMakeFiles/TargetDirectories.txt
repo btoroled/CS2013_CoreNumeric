@@ -1,0 +1,3 @@
+/Users/btoro/Documents/UTEC/Programacion/C++/PROG 3/CS2013_CoreNumeric/cmake-build-debug/CMakeFiles/CS2013_CoreNumeric.dir
+/Users/btoro/Documents/UTEC/Programacion/C++/PROG 3/CS2013_CoreNumeric/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/btoro/Documents/UTEC/Programacion/C++/PROG 3/CS2013_CoreNumeric/cmake-build-debug/CMakeFiles/rebuild_cache.dir
